@@ -1,0 +1,11 @@
+build/
+dist/
+sandbox/
+*.zip
+*.big
+*.exe
+*.dll
+*.dat
+*.pdb
+*.lib
+__pycache__/

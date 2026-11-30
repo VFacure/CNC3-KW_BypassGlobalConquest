@@ -1,0 +1,25 @@
+{
+  "project": "CNC3-KW_BypassGlobalConquest",
+  "target": "Kane's Wrath 1.2 (RetailExe\\1.2\\cnc3ep1.dat, canonical SHA-256 42a95042f8be153cfe9594c21fc0fa7c9e44ff3221f59df0f3b49565e7f7e23a)",
+  "version": "1.0.0",
+  "route": "C: KWEngine plugin (data route A and Lua route B shown impossible, see docs/DESIGN.md)",
+  "requires": "KWEngine 1.0.0 with [Plugins] Enabled=1",
+  "status": "released",
+  "offline_checks": {
+    "verify_sites": "PASS (17 gates, 2 vtable slots, 6 string references, 6 return conventions)",
+    "plugin_test_default": "PASS 53/53",
+    "plugin_test_skirmish_ini": "PASS 53/53",
+    "reproducible_build": "PASS"
+  },
+  "dll_sha256": "555a2c0ed08c9eba3d29e6dcf483e579dc33525ca5922878df3f106e0b5307b5",
+  "package": "dist\\BypassGlobalConquest-1.0.0 (+ .zip), hashes in SHA256SUMS",
+  "deployed": true,
+  "deployed_at": "2026-11-17T01:14-03:00 (game closed, hashes verified)",
+  "deploy_target": "D:\\SteamLibrary\\steamapps\\common\\Command and Conquer 3 - Kane's Wrath\\RetailExe\\1.2\\KWEnginePlugins",
+  "install_record": "KWEnginePlugins\\BypassGlobalConquest.install.txt",
+  "rollback": "install.ps1 -Uninstall (removes the two installed files; nothing else is changed)",
+  "live_tested": true,
+  "live_test_plan": "docs/TESTING.md",
+  "github_release": "v1.0.0 published 2026-11-17: https://github.com/VFacure/CNC3-KW_BypassGlobalConquest/releases/tag/v1.0.0 (asset BypassGlobalConquest-1.0.0.zip sha256 a0a3b1a3187b02ee27c64dc9a486c138c0ad3ea0f5e89da0d5ae6d284ec06ba4, verified after download; DLL inside = deployed 555a2c0e...)",
+  "live_test_result": "PASS: owner confirmation 2026-11-17 (\"working perfectly\")"
+}
