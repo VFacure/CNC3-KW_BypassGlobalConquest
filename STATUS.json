@@ -12,7 +12,7 @@
     "reproducible_build": "PASS"
   },
   "dll_sha256": "340739d667b08f4e4a85daa21b7b05c5a813ba7ab3c929f4ebac7497acb89804",
-  "package": "dist\\BypassGlobalConquest-1.0.0 (+ .zip), hashes in SHA256SUMS",
+  "package": "dist\\BypassGlobalConquest-1.0.1 (+ .zip, copied to release\\ with release\\SHA256SUMS), hashes in SHA256SUMS; 1.0.1 drops the exe file-hash check (the code gates decide), deployed 2026-11-30",
   "deployed": true,
   "deployed_at": "2026-11-17T01:14-03:00 (game closed, hashes verified)",
   "deploy_target": "D:\\SteamLibrary\\steamapps\\common\\Command and Conquer 3 - Kane's Wrath\\RetailExe\\1.2\\KWEnginePlugins",
