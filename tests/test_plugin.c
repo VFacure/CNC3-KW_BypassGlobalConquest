@@ -188,17 +188,15 @@ static int child(const char *exe_path, const char *dll_path, int skirmish_ini) {
     CHECK(init != NULL, "TWE_PluginInit exported");
     if (!init) return 1;
 
-    /* Refusals first: nothing may be written. */
+    /* No file hash is required: another copy of 1.2 (other hash, same code) installs. */
     api.exe_sha256 = "0000";
-    CHECK(init(&api) == 0 && n_patches == 0 && n_hooks == 0 && n_ticks == 0, "declines another executable, writes nothing");
-    api.exe_sha256 = BGC_EXE_SHA256_CANON;
     uint8_t keep = *(uint8_t *)(uintptr_t)(0x98BA17 + 17);
     *(uint8_t *)(uintptr_t)(0x98BA17 + 17) = 2;
     CHECK(init(&api) == 0 && n_patches == 0 && n_hooks == 0 && n_ticks == 0, "declines when one engine byte differs, writes nothing");
     *(uint8_t *)(uintptr_t)(0x98BA17 + 17) = keep;
 
     /* Install. */
-    CHECK(init(&api) == 1, "installs on the KW 1.2 image");
+    CHECK(init(&api) == 1, "installs on the KW 1.2 image whatever its file hash");
     CHECK(n_patches == 2 && n_hooks == 1 && n_ticks == 1, "two slot patches, one hook, one tick callback (%d %d %d)", n_patches, n_hooks, n_ticks);
     CHECK(hooked_at == KW_IS_RESTART_ALLOWED, "hook target isRestartAllowed");
     CHECK(R32(KW_OWNER_VT_RESTART_SLOT) != KW_OWNER_ON_RESTART && R32(KW_GAMETEXT_VT_FETCH_SLOT) != KW_GAMETEXT_FETCH, "both slots redirected");

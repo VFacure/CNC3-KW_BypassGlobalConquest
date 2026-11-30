@@ -27,7 +27,7 @@
 #include "twengine_plugin.h"
 #include "kw12_sites.h"
 
-#define BGC_VERSION "1.0.0"
+#define BGC_VERSION "1.0.1"
 
 static const TWE_Api *g;
 
@@ -232,14 +232,12 @@ __declspec(dllexport) int __cdecl TWE_PluginInit(const TWE_Api *api) {
     load_settings();
     api->log("BypassGlobalConquest %s: KWEngine %s, exe kind %d", BGC_VERSION, api->engine_version, api->exe_kind);
     if (!cfg.enabled) { api->log("BypassGlobalConquest: Enabled=0 in the ini; not installed"); return 0; }
-    if (api->exe_kind != BGC_EXE_KIND_KW12 || !api->exe_sha256 || strcmp(api->exe_sha256, BGC_EXE_SHA256_CANON)) {
-        api->log("BypassGlobalConquest: this is not the Kane's Wrath 1.2 executable it was made for; not installed");
-        return 0;
-    }
+    /* No file hash is required: every Kane's Wrath 1.2 copy (retail, The First Decade, Origin/EA App, Steam)
+       holds the same engine code, and the gates below check that code itself. */
     for (size_t i = 0; i < sizeof bgc_gates / sizeof bgc_gates[0]; i++) {
         const BgcGate *gt = &bgc_gates[i];
         if (IsBadReadPtr((const void *)gt->at, gt->n) || memcmp((const void *)gt->at, gt->bytes, gt->n)) {
-            api->log("BypassGlobalConquest: engine code differs at %08X (%s); not installed", (unsigned)gt->at, gt->what);
+            api->log("BypassGlobalConquest: engine code differs at %08X (%s): this is not Kane's Wrath 1.2, the version it supports; not installed", (unsigned)gt->at, gt->what);
             return 0;
         }
     }

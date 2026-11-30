@@ -50,7 +50,9 @@ You need **Kane's Wrath 1.2** with **KWEngine 1.0.0** installed, and `[Plugins] 
 
 ## Compatibility
 
-- **Kane's Wrath 1.2 only** (`RetailExe\1.2\cnc3ep1.dat`). Tiberium Wars is not affected.
+- **Kane's Wrath 1.2** (`RetailExe\1.2\cnc3ep1.dat`), from any store: retail, The First Decade, Origin/EA App or
+  Steam. No file hash is checked; the plugin checks the engine code itself. On another build (such as 1.3, the 2025
+  update, which mods do not use) it stays off and says so in `KWEngine.log`. Tiberium Wars is not affected.
 - Needs KWEngine 1.0.0 with plugins enabled.
 
 ## Credits

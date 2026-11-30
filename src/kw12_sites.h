@@ -5,6 +5,7 @@
 #pragma once
 #include <stdint.h>
 
+/* The reference copy the sites were read from (tools/verify_sites.py). The plugin does not check it: the gates do. */
 #define BGC_EXE_SHA256_CANON "42a95042f8be153cfe9594c21fc0fa7c9e44ff3221f59df0f3b49565e7f7e23a"
 #define BGC_EXE_KIND_KW12 2              /* TWE_Api.exe_kind reported by KWEngine for KW 1.2 */
 

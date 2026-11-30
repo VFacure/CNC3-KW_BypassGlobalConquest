@@ -1,7 +1,7 @@
 {
   "project": "CNC3-KW_BypassGlobalConquest",
   "target": "Kane's Wrath 1.2 (RetailExe\\1.2\\cnc3ep1.dat, canonical SHA-256 42a95042f8be153cfe9594c21fc0fa7c9e44ff3221f59df0f3b49565e7f7e23a)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "route": "C: KWEngine plugin (data route A and Lua route B shown impossible, see docs/DESIGN.md)",
   "requires": "KWEngine 1.0.0 with [Plugins] Enabled=1",
   "status": "released",
@@ -11,7 +11,7 @@
     "plugin_test_skirmish_ini": "PASS 53/53",
     "reproducible_build": "PASS"
   },
-  "dll_sha256": "555a2c0ed08c9eba3d29e6dcf483e579dc33525ca5922878df3f106e0b5307b5",
+  "dll_sha256": "340739d667b08f4e4a85daa21b7b05c5a813ba7ab3c929f4ebac7497acb89804",
   "package": "dist\\BypassGlobalConquest-1.0.0 (+ .zip), hashes in SHA256SUMS",
   "deployed": true,
   "deployed_at": "2026-11-17T01:14-03:00 (game closed, hashes verified)",

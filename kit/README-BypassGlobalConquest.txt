@@ -1,4 +1,4 @@
-BypassGlobalConquest 1.0.0 - Command & Conquer 3: Kane's Wrath 1.2
+BypassGlobalConquest 1.0.1 - Command & Conquer 3: Kane's Wrath 1.2 (any store: retail, The First Decade, Origin/EA App, Steam)
 ====================================================================
 Adds a VICTORY button to the Esc screen of Global Conquest battles, directly above SURRENDER (in the place
 of the RESTART button, which is greyed out in Global Conquest). Press it and confirm: every enemy structure and

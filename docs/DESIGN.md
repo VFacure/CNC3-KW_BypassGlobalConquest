@@ -87,8 +87,9 @@ tick.
 
 ## Safety
 
-- **Identity.** It loads only on the KW 1.2 executable with canonical SHA-256 `42a95042...e7f7e23a` (KWEngine's
-  `exe_sha256`).
+- **Identity.** No file hash is checked (since 1.0.1): every KW 1.2 copy (retail, The First Decade, Origin/EA App,
+  Steam) holds the same engine code, and the gates below check that code. On any other build they do not match and
+  the plugin declines, with the first differing gate in `KWEngine.log`.
 - **Gates.** 17 read-only byte gates cover every offset, flag value and calling convention the plugin relies
   on (`src/kw12_sites.h`). Any difference and it declines before writing anything. KWEngine's `patch`/`hook`
   check the bytes again.
